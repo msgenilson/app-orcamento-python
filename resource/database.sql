@@ -1,0 +1,21 @@
+CREATE TABLE orcamento (
+	id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+	descricao TEXT,
+	data_registro TIMESTAMP DEFAULT (CURRENT_TIMESTAMP),
+	data_atualizacao TIMESTAMP DEFAULT (CURRENT_TIMESTAMP),
+	total_itens INTEGER DEFAULT(0),
+	total_unidade REAL DEFAULT(0.0),
+	valor_total REAL DEFAULT(0.0)
+);
+
+CREATE TABLE orcamento_item (
+	id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+	descricao TEXT,
+	data_registro TIMESTAMP DEFAULT (CURRENT_TIMESTAMP),
+	data_atualizacao TIMESTAMP DEFAULT (CURRENT_TIMESTAMP),
+	quantidade REAL DEFAULT(0.0),
+	valor REAL DEFAULT(0.0),
+	total REAL DEFAULT(0.0),
+	orcamento_id INTEGER NOT NULL,
+	CONSTRAINT orcamento_item_orcamento_FK FOREIGN KEY (orcamento_id) REFERENCES orcamento(id) ON DELETE CASCADE ON UPDATE CASCADE
+);

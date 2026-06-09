@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Ambientes virtuais
+venv/
+env/
+.env/
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs e relatórios gerados
+*.log
+report.pdf
+*.pdf
+
+# Arquivos temporários de distribuição
+*.zip
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de teste temporários
+teste.py
